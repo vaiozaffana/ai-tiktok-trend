@@ -1,0 +1,24 @@
+# Virtual environments
+venv/
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+# agents
+.kiro/
